@@ -84,6 +84,13 @@ validate_specのmain_caliber_range（100mm未満の小型艦）によるもの�
 
 ## 3. 残存課題
 
+> **2026-07-24 更新**: 3.2 と 3.3 は評価器の艦種別化で解消（commit参照）。
+> `validate_spec` の `main_caliber_range` と `validate_equipment` の `main_battery_range` が
+> 生成器と同一の `SHIP_TYPE_MAIN_GUN_CLAMP` を参照するようになり、eval 122件で
+> `main_caliber_range` 8件→0件・`main_battery_candidate_range` 2件→0件。
+> 3.1（L/B ratio）と 3.5（矛盾検出）も本レポート以降に解消済み（現状どちらも FAIL 0件）。
+> 3.4（raw出力ノイズ）は Phase 6 再学習待ち。
+
 ### 3.1 L/B ratio（駆逐艦系のbeamが狭い）
 
 `estimate_dimensions` が駆逐艦hullに `0.65 × scale` のbeamを与えるため、
@@ -95,13 +102,13 @@ L/B ratioが15前後になりplausibility checkerのhard band（5-15）上限を
 
 ### 3.2 validate_spec の main_caliber_range（100mm下限）
 
-patrol_boat（76mm）が `validate_spec` の `main_caliber_range`（100-520mm）でWARNになる。
-小型艦向けに下限を下げるか、ship_type別の範囲を導入する必要がある。
+~~patrol_boat（76mm）が `validate_spec` の `main_caliber_range`（100-520mm）でWARNになる。~~
+→ **解消(2026-07-24)**: `main_caliber_range` を ship_type 判別化（`SHIP_TYPE_MAIN_GUN_CLAMP` 参照）。
 
 ### 3.3 大型駆逐艦の155mm砲
 
-large_destroyer の155mm砲が `validate_equipment` の `main_battery_range`（destroyer=76-127mm）でWARNになる。
-`main_battery_range` がhull_kind（destroyer）基準で、ship_type（large_destroyer）を考慮していない。
+~~large_destroyer の155mm砲が `validate_equipment` の `main_battery_range`（destroyer=76-127mm）でWARNになる。~~
+→ **解消(2026-07-24)**: `main_battery_range` が ship_type を優先参照（large_destroyer=100-155）。
 
 ### 3.4 モデルのraw出力は依然ノイズ
 
@@ -119,9 +126,9 @@ Phase 3（矛盾検出）は未実装。
 
 | 優先度 | タスク | 影響 |
 |---|---|---|
-| 中 | L/B ratio修正（estimate_dimensions係数調整） | 6件の"review"→"accepted"化 |
-| 中 | validate_spec/main_battery_range のship_type対応 | large_destroyer 155mm, patrol_boat 76mmのWARN解消 |
-| 中 | Phase 3: 矛盾制約検出 | contradiction_001/002の適切な処理 |
+| ✅済 | ~~L/B ratio修正（estimate_dimensions係数調整）~~ | 6件の"review"→"accepted"化 |
+| ✅済(2026-07-24) | ~~validate_spec/main_battery_range のship_type対応~~ | large_destroyer 155mm, patrol_boat 76mmのWARN解消 |
+| ✅済 | ~~Phase 3: 矛盾制約検出~~ | contradiction_001/002の適切な処理 |
 | 低 | Phase 5: eval_suite raw/patch分離メトリクス | モデル貢献の定量評価 |
 | 低 | Phase 8: 国家capability tier | 小国の過剰性能防止 |
 | 低 | Phase 6: モデル再学習 | raw出力の品質向上（現在はルール依存） |

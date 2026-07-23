@@ -53,9 +53,16 @@ uv run python -m tools.eval_suite --extended-count 100 --json-report data/navspe
 
 ## 残課題
 
-- 小型艦の `main_caliber_range` や `displacement_area_ratio` は一部 review のまま。
-- large_destroyer / commerce_raider_cruiser など、艦種別主砲評価の細分化は追加改善余地あり。
-- モデルraw出力は依然ルールベース補正への依存が大きい。
+> **2026-07-24 更新**: 下記1〜2項目は評価器の艦種別化で解消（`tools/navspec_common.py` /
+> `tools/navspec_equipment.py` / `tools/navspec_shiptypes.py`）。評価器が生成器と同一の
+> `SHIP_TYPE_MAIN_GUN_CLAMP` と hull別 `DISP_AREA_RATIO_BAND_BY_HULL` を参照するように
+> なり、eval 122件で `main_caliber_range` / `main_battery_candidate_range` /
+> `displacement_area_ratio` の WARN 45件→0件、plausibility avg 90.9→92.5。
+> 3項目目（raw出力のルール依存）は Phase 6 モデル再学習待ち。
+
+- ~~小型艦の `main_caliber_range` や `displacement_area_ratio` は一部 review のまま。~~ → **解消(2026-07-24)**
+- ~~large_destroyer / commerce_raider_cruiser など、艦種別主砲評価の細分化は追加改善余地あり。~~ → **解消(2026-07-24)**
+- モデルraw出力は依然ルールベース補正への依存が大きい。（Phase 6 再学習待ち）
 
 ## 成果物
 

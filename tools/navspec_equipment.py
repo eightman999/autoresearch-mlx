@@ -4,6 +4,11 @@ from __future__ import annotations
 
 from typing import Any
 
+try:
+    from navspec_shiptypes import SHIP_TYPE_MAIN_GUN_CLAMP  # direct run: tools/ on sys.path
+except ImportError:
+    from tools.navspec_shiptypes import SHIP_TYPE_MAIN_GUN_CLAMP  # package import from repo root
+
 
 def _num(value: Any) -> float | None:
     if isinstance(value, bool):
@@ -101,7 +106,12 @@ def era_profile_for(year: int | None, disp: float | None) -> dict[str, Any]:
     }
 
 
-def main_battery_range(era: str, size_band: str, hull_kind: str | None) -> tuple[int, int]:
+def main_battery_range(era: str, size_band: str, hull_kind: str | None, ship_type: str | None = None) -> tuple[int, int]:
+    # ship_type が生成器の主砲帯テーブルにあればそれを優先する。
+    # (large_destroyer=100-155, commerce_raider_cruiser=150-283, patrol_boat=37-76 等)
+    if ship_type and ship_type in SHIP_TYPE_MAIN_GUN_CLAMP:
+        lo, hi = SHIP_TYPE_MAIN_GUN_CLAMP[ship_type]
+        return (int(lo), int(hi))
     if hull_kind in ("destroyer", "frigate"):
         return (76, 127)
     if hull_kind == "cruiser":
@@ -319,7 +329,7 @@ def equipment_plan(record: dict[str, Any], profile: Any = None) -> dict[str, Any
     era = era_profile["era"]
     hull_kind = record.get("hull_kind")
     main_cal = main_caliber_mm(record, profile)
-    main_min, main_max = main_battery_range(era, era_profile["size_band"], hull_kind)
+    main_min, main_max = main_battery_range(era, era_profile["size_band"], hull_kind, record.get("type"))
     selected_main = main_cal if main_cal is not None else float((main_min + main_max) // 2)
     arm = record.get("armament", {})
     main_barrels = _num(arm.get("main_barrels"))

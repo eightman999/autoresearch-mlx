@@ -387,3 +387,25 @@ def lb_ratio_band_for(ship_type: str | None, hull_kind: str | None) -> tuple[flo
     if hull_kind and hull_kind in LB_RATIO_BANDS_BY_HULL:
         return LB_RATIO_BANDS_BY_HULL[hull_kind]
     return LB_RATIO_BANDS_BY_HULL["other"]
+
+
+# 排水量/(L*B) の hull 判定帯。上限は従来値(18.0)を維持して新規WARNを出さない。
+# 下限のみ hull 別に引き下げ、細長い小型艦の誤WARNを解消する。
+# (2026-07-10 eval 122件の実測分布に基づく: destroyer 1.55-1.96, other 1.66-2.90,
+#  cruiser 2.77-4.07, coastal_battleship 3.30, battleship 4.35-4.39)
+DISP_AREA_RATIO_BAND_BY_HULL: dict[str, tuple[float, float]] = {
+    "destroyer": (1.4, 18.0),
+    "other": (1.4, 18.0),
+    "cruiser": (2.4, 18.0),
+    "coastal_battleship": (2.8, 18.0),
+    "battleship": (3.5, 18.0),
+    "battlecruiser": (3.5, 18.0),
+    "carrier": (2.5, 18.0),
+    "submarine": (3.0, 18.0),
+}
+
+
+def disp_area_ratio_band_for(hull_kind: str | None) -> tuple[float, float]:
+    if hull_kind and hull_kind in DISP_AREA_RATIO_BAND_BY_HULL:
+        return DISP_AREA_RATIO_BAND_BY_HULL[hull_kind]
+    return (2.0, 18.0)

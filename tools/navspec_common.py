@@ -20,9 +20,9 @@ except ImportError:
     from tools.navspec_equipment import validate_equipment  # package import from repo root
 
 try:
-    from navspec_shiptypes import lb_ratio_band_for  # direct run: tools/ on sys.path
+    from navspec_shiptypes import lb_ratio_band_for, disp_area_ratio_band_for, SHIP_TYPE_MAIN_GUN_CLAMP  # direct run: tools/ on sys.path
 except ImportError:
-    from tools.navspec_shiptypes import lb_ratio_band_for  # package import from repo root
+    from tools.navspec_shiptypes import lb_ratio_band_for, disp_area_ratio_band_for, SHIP_TYPE_MAIN_GUN_CLAMP  # package import from repo root
 
 
 DEFAULT_SSW_ROOT = Path("/Users/eightman/dev/hoi4/SSW_mod")
@@ -214,7 +214,8 @@ def validate_spec(record: dict[str, Any]) -> list[dict[str, str]]:
 
     if disp and length and breadth:
         area_ratio = disp / (length * breadth)
-        if not (2.0 <= area_ratio <= 18.0):
+        ar_min, ar_max = disp_area_ratio_band_for(hull_kind)
+        if not (ar_min <= area_ratio <= ar_max):
             issues.append({"severity": "warn", "code": "displacement_area_ratio", "message": f"W/(L*B) {area_ratio:.2f}"})
 
     if speed is not None and not (5.0 <= speed <= 45.0):
@@ -230,7 +231,11 @@ def validate_spec(record: dict[str, Any]) -> list[dict[str, str]]:
     if belt is not None and not (25 <= belt <= 600):
         issues.append({"severity": "warn", "code": "belt_range", "message": f"implausible belt armor: {belt}"})
 
-    if main_cal is not None and not (100 <= main_cal <= 520):
+    # 主砲口径の範囲チェックは ship_type 別(生成器と同一テーブル)。
+    # ship_type が不明な場合は従来の固定帯(100-520)にフォールバックする。
+    ship_type = record.get("type")
+    cal_lo, cal_hi = SHIP_TYPE_MAIN_GUN_CLAMP.get(ship_type, (100.0, 520.0)) if ship_type else (100.0, 520.0)
+    if main_cal is not None and not (cal_lo <= main_cal <= cal_hi):
         issues.append({"severity": "warn", "code": "main_caliber_range", "message": f"main caliber {main_cal}"})
     if main_barrels is not None and not (1 <= main_barrels <= 16):
         issues.append({"severity": "warn", "code": "main_barrel_count", "message": f"main barrels {main_barrels}"})

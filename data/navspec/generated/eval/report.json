@@ -6,8 +6,8 @@
     "year": 1931,
     "ship_type": "patrol_boat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 7.0,
     "raw_json_valid": true,
     "raw_text_len": 955,
     "raw_fields_present": [],
@@ -77,8 +77,8 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 82.0,
-    "plausibility_verdict": "review",
+    "plausibility_score": 90.0,
+    "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
         "sev": "warn",
@@ -87,18 +87,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.66"
-      },
-      {
-        "sev": "warn",
-        "code": "main_caliber_range",
-        "msg": "main caliber 76"
-      },
-      {
-        "sev": "warn",
         "code": "main_caliber_displacement_band",
         "msg": "main-caliber per thousand tons 123 mm/kt outside normal band 8-90 mm/kt"
+      },
+      {
+        "sev": "warn",
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -123,8 +118,8 @@
     "year": 1942,
     "ship_type": "light_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 884,
     "raw_fields_present": [],
@@ -225,8 +220,8 @@
     "year": 1950,
     "ship_type": "destroyer_escort",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.6,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 873,
     "raw_fields_present": [],
@@ -296,7 +291,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 92.0,
+    "plausibility_score": 94.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -306,8 +301,8 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.65"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -332,8 +327,8 @@
     "year": 1885,
     "ship_type": "armored_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 955,
     "raw_fields_present": [],
@@ -434,8 +429,8 @@
     "year": 1912,
     "ship_type": "torpedo_boat_tender",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 882,
     "raw_fields_present": [],
@@ -536,8 +531,8 @@
     "year": 1855,
     "ship_type": "ship_of_the_line",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 878,
     "raw_fields_present": [],
@@ -648,8 +643,8 @@
     "year": 1888,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.9,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 911,
     "raw_fields_present": [],
@@ -750,8 +745,8 @@
     "year": 1905,
     "ship_type": "pre_dreadnought_battleship",
     "hull_kind": "battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 5.0,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 921,
     "raw_fields_present": [],
@@ -852,8 +847,8 @@
     "year": 1907,
     "ship_type": "dreadnought_battleship",
     "hull_kind": "battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 5.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 887,
     "raw_fields_present": [],
@@ -959,8 +954,8 @@
     "year": 1922,
     "ship_type": "treaty_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.8,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 912,
     "raw_fields_present": [],
@@ -1066,8 +1061,8 @@
     "year": 1936,
     "ship_type": "large_destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 5.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 840,
     "raw_fields_present": [],
@@ -1137,23 +1132,13 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 76.0,
+    "plausibility_score": 83.0,
     "plausibility_verdict": "review",
     "plausibility_findings": [
       {
         "sev": "warn",
         "code": "missing_scoring_input",
         "msg": "missing power; plausibility score has lower confidence"
-      },
-      {
-        "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.62"
-      },
-      {
-        "sev": "warn",
-        "code": "main_battery_candidate_range",
-        "msg": "main caliber 155.0 outside candidate range 76-127"
       },
       {
         "sev": "warn",
@@ -1164,6 +1149,11 @@
         "sev": "warn",
         "code": "main_caliber_by_hull_band",
         "msg": "main caliber 155 mm outside normal band 76-130 mm"
+      },
+      {
+        "sev": "warn",
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -1188,8 +1178,8 @@
     "year": 1944,
     "ship_type": "anti_air_destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.9,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 936,
     "raw_fields_present": [],
@@ -1259,7 +1249,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -1269,13 +1259,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.61"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -1300,8 +1290,8 @@
     "year": 1950,
     "ship_type": "anti_air_light_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 5.0,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 919,
     "raw_fields_present": [],
@@ -1402,8 +1392,8 @@
     "year": 1938,
     "ship_type": "heavy_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 5.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 957,
     "raw_fields_present": [],
@@ -1524,8 +1514,8 @@
     "year": 1941,
     "ship_type": "light_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.7,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 861,
     "raw_fields_present": [],
@@ -1641,8 +1631,8 @@
     "year": 1940,
     "ship_type": "commerce_raider_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 5.7,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 857,
     "raw_fields_present": [],
@@ -1712,7 +1702,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 76.0,
+    "plausibility_score": 78.0,
     "plausibility_verdict": "review",
     "plausibility_findings": [
       {
@@ -1722,13 +1712,13 @@
       },
       {
         "sev": "warn",
-        "code": "main_battery_candidate_range",
-        "msg": "main caliber 280.0 outside candidate range 127-203"
+        "code": "main_caliber_by_hull_band",
+        "msg": "main caliber 280 mm outside normal band 127-203 mm; hard band is 76-240"
       },
       {
         "sev": "warn",
-        "code": "main_caliber_by_hull_band",
-        "msg": "main caliber 280 mm outside normal band 127-203 mm; hard band is 76-240"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -1763,8 +1753,8 @@
     "year": 1943,
     "ship_type": "destroyer_escort",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.5,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 940,
     "raw_fields_present": [],
@@ -1834,7 +1824,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 92.0,
+    "plausibility_score": 94.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -1844,8 +1834,8 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.65"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -1880,8 +1870,8 @@
     "year": 1934,
     "ship_type": "destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 5.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 912,
     "raw_fields_present": [],
@@ -1951,7 +1941,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -1961,13 +1951,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.55"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.42 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.42 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -1997,8 +1987,8 @@
     "year": 1939,
     "ship_type": "coastal_defense_ship",
     "hull_kind": "coastal_battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 876,
     "raw_fields_present": [],
@@ -2119,8 +2109,8 @@
     "year": 1950,
     "ship_type": "patrol_frigate",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 864,
     "raw_fields_present": [],
@@ -2190,7 +2180,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -2200,13 +2190,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.85"
+        "code": "speed_role_band",
+        "msg": "speed 20.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 20.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -2237,7 +2227,7 @@
     "ship_type": "destroyer",
     "hull_kind": "destroyer",
     "gen_returncode": 0,
-    "gen_elapsed_s": 0.3,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 1031,
     "raw_fields_present": [],
@@ -2692,8 +2682,8 @@
     "year": 1942,
     "ship_type": "light_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 900,
     "raw_fields_present": [],
@@ -2794,8 +2784,8 @@
     "year": 1939,
     "ship_type": "coastal_defense_ship",
     "hull_kind": "coastal_battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 878,
     "raw_fields_present": [],
@@ -2901,8 +2891,8 @@
     "year": 1950,
     "ship_type": "destroyer_escort",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 775,
     "raw_fields_present": [],
@@ -2972,7 +2962,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 86.0,
+    "plausibility_score": 94.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -2982,13 +2972,8 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.65"
-      },
-      {
-        "sev": "warn",
-        "code": "main_caliber_range",
-        "msg": "main caliber 76"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -3007,8 +2992,8 @@
     "year": 1931,
     "ship_type": "patrol_boat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.0,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 942,
     "raw_fields_present": [],
@@ -3078,8 +3063,8 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 82.0,
-    "plausibility_verdict": "review",
+    "plausibility_score": 90.0,
+    "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
         "sev": "warn",
@@ -3088,18 +3073,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.66"
-      },
-      {
-        "sev": "warn",
-        "code": "main_caliber_range",
-        "msg": "main caliber 76"
-      },
-      {
-        "sev": "warn",
         "code": "main_caliber_displacement_band",
         "msg": "main-caliber per thousand tons 123 mm/kt outside normal band 8-90 mm/kt"
+      },
+      {
+        "sev": "warn",
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -3124,8 +3104,8 @@
     "year": 1950,
     "ship_type": "patrol_frigate",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 887,
     "raw_fields_present": [],
@@ -3195,7 +3175,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -3205,13 +3185,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.85"
+        "code": "speed_role_band",
+        "msg": "speed 20.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 20.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -3236,8 +3216,8 @@
     "year": 1944,
     "ship_type": "gunboat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 930,
     "raw_fields_present": [],
@@ -3641,8 +3621,8 @@
     "year": 1938,
     "ship_type": "heavy_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.0,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 878,
     "raw_fields_present": [],
@@ -3748,8 +3728,8 @@
     "year": 1907,
     "ship_type": "dreadnought_battleship",
     "hull_kind": "battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 931,
     "raw_fields_present": [],
@@ -3855,8 +3835,8 @@
     "year": 1888,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 863,
     "raw_fields_present": [],
@@ -3951,8 +3931,8 @@
     "year": 1942,
     "ship_type": "light_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 778,
     "raw_fields_present": [],
@@ -4053,8 +4033,8 @@
     "year": 1939,
     "ship_type": "coastal_defense_ship",
     "hull_kind": "coastal_battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 3.9,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 860,
     "raw_fields_present": [],
@@ -4160,8 +4140,8 @@
     "year": 1950,
     "ship_type": "destroyer_escort",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.6,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 816,
     "raw_fields_present": [],
@@ -4231,7 +4211,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 86.0,
+    "plausibility_score": 94.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -4241,13 +4221,8 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.65"
-      },
-      {
-        "sev": "warn",
-        "code": "main_caliber_range",
-        "msg": "main caliber 76"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -4570,8 +4545,8 @@
     "year": 1940,
     "ship_type": "sloop",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 5.6,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 938,
     "raw_fields_present": [],
@@ -4641,7 +4616,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -4651,13 +4626,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.96"
+        "code": "speed_role_band",
+        "msg": "speed 17.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 17.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -4682,8 +4657,8 @@
     "year": 1935,
     "ship_type": "destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.5,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 958,
     "raw_fields_present": [],
@@ -4753,7 +4728,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -4763,13 +4738,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.56"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.411 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.411 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -4794,8 +4769,8 @@
     "year": 1944,
     "ship_type": "anti_air_destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.8,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 903,
     "raw_fields_present": [],
@@ -4865,7 +4840,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -4875,13 +4850,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.61"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -4900,8 +4875,8 @@
     "year": 1938,
     "ship_type": "heavy_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.5,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 984,
     "raw_fields_present": [],
@@ -5007,8 +4982,8 @@
     "year": 1907,
     "ship_type": "dreadnought_battleship",
     "hull_kind": "battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.8,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 840,
     "raw_fields_present": [],
@@ -5114,8 +5089,8 @@
     "year": 1888,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.8,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 929,
     "raw_fields_present": [],
@@ -5211,7 +5186,7 @@
     "ship_type": "destroyer",
     "hull_kind": "destroyer",
     "gen_returncode": 0,
-    "gen_elapsed_s": 0.2,
+    "gen_elapsed_s": 0.3,
     "raw_json_valid": true,
     "raw_text_len": 1102,
     "raw_fields_present": [],
@@ -5514,8 +5489,8 @@
     "year": 1950,
     "ship_type": "patrol_frigate",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 900,
     "raw_fields_present": [],
@@ -5585,7 +5560,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -5595,13 +5570,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.85"
+        "code": "speed_role_band",
+        "msg": "speed 20.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 20.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -5626,8 +5601,8 @@
     "year": 1944,
     "ship_type": "gunboat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 936,
     "raw_fields_present": [],
@@ -5733,8 +5708,8 @@
     "year": 1885,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.5,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 933,
     "raw_fields_present": [],
@@ -5829,8 +5804,8 @@
     "year": 1940,
     "ship_type": "sloop",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 836,
     "raw_fields_present": [],
@@ -5900,7 +5875,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -5910,13 +5885,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.96"
+        "code": "speed_role_band",
+        "msg": "speed 17.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 17.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -5941,8 +5916,8 @@
     "year": 1935,
     "ship_type": "destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 979,
     "raw_fields_present": [],
@@ -6012,7 +5987,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -6022,13 +5997,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.56"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.411 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.411 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -6053,8 +6028,8 @@
     "year": 1944,
     "ship_type": "anti_air_destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 911,
     "raw_fields_present": [],
@@ -6124,7 +6099,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -6134,13 +6109,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.61"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -6160,7 +6135,7 @@
     "ship_type": "destroyer",
     "hull_kind": "destroyer",
     "gen_returncode": 0,
-    "gen_elapsed_s": 0.2,
+    "gen_elapsed_s": 0.3,
     "raw_json_valid": true,
     "raw_text_len": 1102,
     "raw_fields_present": [],
@@ -6463,8 +6438,8 @@
     "year": 1939,
     "ship_type": "coastal_defense_ship",
     "hull_kind": "coastal_battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 3.8,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 830,
     "raw_fields_present": [],
@@ -6570,8 +6545,8 @@
     "year": 1950,
     "ship_type": "destroyer_escort",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.9,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 868,
     "raw_fields_present": [],
@@ -6641,7 +6616,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 92.0,
+    "plausibility_score": 94.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -6651,8 +6626,8 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.65"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -6677,8 +6652,8 @@
     "year": 1931,
     "ship_type": "patrol_boat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 886,
     "raw_fields_present": [],
@@ -6748,8 +6723,8 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 82.0,
-    "plausibility_verdict": "review",
+    "plausibility_score": 90.0,
+    "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
         "sev": "warn",
@@ -6758,18 +6733,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.66"
-      },
-      {
-        "sev": "warn",
-        "code": "main_caliber_range",
-        "msg": "main caliber 76"
-      },
-      {
-        "sev": "warn",
         "code": "main_caliber_displacement_band",
         "msg": "main-caliber per thousand tons 123 mm/kt outside normal band 8-90 mm/kt"
+      },
+      {
+        "sev": "warn",
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -6788,8 +6758,8 @@
     "year": 1950,
     "ship_type": "patrol_frigate",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 748,
     "raw_fields_present": [],
@@ -6859,7 +6829,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -6869,13 +6839,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.85"
+        "code": "speed_role_band",
+        "msg": "speed 20.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 20.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -6900,8 +6870,8 @@
     "year": 1944,
     "ship_type": "gunboat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 3.9,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 854,
     "raw_fields_present": [],
@@ -7007,8 +6977,8 @@
     "year": 1885,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.5,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 991,
     "raw_fields_present": [],
@@ -7407,8 +7377,8 @@
     "year": 1907,
     "ship_type": "dreadnought_battleship",
     "hull_kind": "battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 920,
     "raw_fields_present": [],
@@ -7514,8 +7484,8 @@
     "year": 1888,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 906,
     "raw_fields_present": [],
@@ -7616,8 +7586,8 @@
     "year": 1942,
     "ship_type": "light_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.6,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 918,
     "raw_fields_present": [],
@@ -7712,8 +7682,8 @@
     "year": 1939,
     "ship_type": "coastal_defense_ship",
     "hull_kind": "coastal_battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.0,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 837,
     "raw_fields_present": [],
@@ -7819,8 +7789,8 @@
     "year": 1950,
     "ship_type": "destroyer_escort",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 831,
     "raw_fields_present": [],
@@ -7890,7 +7860,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 92.0,
+    "plausibility_score": 94.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -7900,8 +7870,8 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.65"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -7926,8 +7896,8 @@
     "year": 1931,
     "ship_type": "patrol_boat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 740,
     "raw_fields_present": [],
@@ -7997,8 +7967,8 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 82.0,
-    "plausibility_verdict": "review",
+    "plausibility_score": 90.0,
+    "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
         "sev": "warn",
@@ -8007,18 +7977,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.66"
-      },
-      {
-        "sev": "warn",
-        "code": "main_caliber_range",
-        "msg": "main caliber 76"
-      },
-      {
-        "sev": "warn",
         "code": "main_caliber_displacement_band",
         "msg": "main-caliber per thousand tons 123 mm/kt outside normal band 8-90 mm/kt"
+      },
+      {
+        "sev": "warn",
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -8341,8 +8306,8 @@
     "year": 1935,
     "ship_type": "destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 953,
     "raw_fields_present": [],
@@ -8412,7 +8377,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -8422,13 +8387,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.56"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.411 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.411 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -8453,8 +8418,8 @@
     "year": 1944,
     "ship_type": "anti_air_destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 948,
     "raw_fields_present": [],
@@ -8524,7 +8489,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -8534,13 +8499,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.61"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -8565,8 +8530,8 @@
     "year": 1938,
     "ship_type": "heavy_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 997,
     "raw_fields_present": [],
@@ -8666,8 +8631,8 @@
     "year": 1907,
     "ship_type": "dreadnought_battleship",
     "hull_kind": "battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 842,
     "raw_fields_present": [],
@@ -8773,8 +8738,8 @@
     "year": 1888,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 3.9,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 838,
     "raw_fields_present": [],
@@ -8875,8 +8840,8 @@
     "year": 1942,
     "ship_type": "light_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 919,
     "raw_fields_present": [],
@@ -9275,8 +9240,8 @@
     "year": 1944,
     "ship_type": "gunboat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 3.9,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 920,
     "raw_fields_present": [],
@@ -9382,8 +9347,8 @@
     "year": 1885,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 944,
     "raw_fields_present": [],
@@ -9484,8 +9449,8 @@
     "year": 1940,
     "ship_type": "sloop",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 889,
     "raw_fields_present": [],
@@ -9555,7 +9520,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -9565,13 +9530,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.96"
+        "code": "speed_role_band",
+        "msg": "speed 17.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 17.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -9590,8 +9555,8 @@
     "year": 1935,
     "ship_type": "destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 904,
     "raw_fields_present": [],
@@ -9661,7 +9626,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -9671,13 +9636,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.56"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.411 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.411 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -9702,8 +9667,8 @@
     "year": 1944,
     "ship_type": "anti_air_destroyer",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.5,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 949,
     "raw_fields_present": [],
@@ -9773,7 +9738,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 87.0,
+    "plausibility_score": 89.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -9783,13 +9748,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.61"
+        "code": "block_coefficient_band",
+        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
       },
       {
         "sev": "warn",
-        "code": "block_coefficient_band",
-        "msg": "estimated block coefficient 0.413 outside normal band 0.45-0.75"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -9814,8 +9779,8 @@
     "year": 1938,
     "ship_type": "heavy_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.5,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 994,
     "raw_fields_present": [],
@@ -10219,8 +10184,8 @@
     "year": 1950,
     "ship_type": "destroyer_escort",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 977,
     "raw_fields_present": [],
@@ -10290,7 +10255,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 92.0,
+    "plausibility_score": 94.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -10300,8 +10265,8 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.65"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -10326,8 +10291,8 @@
     "year": 1931,
     "ship_type": "patrol_boat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 930,
     "raw_fields_present": [],
@@ -10397,8 +10362,8 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 82.0,
-    "plausibility_verdict": "review",
+    "plausibility_score": 90.0,
+    "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
         "sev": "warn",
@@ -10407,18 +10372,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.66"
-      },
-      {
-        "sev": "warn",
-        "code": "main_caliber_range",
-        "msg": "main caliber 76"
-      },
-      {
-        "sev": "warn",
         "code": "main_caliber_displacement_band",
         "msg": "main-caliber per thousand tons 123 mm/kt outside normal band 8-90 mm/kt"
+      },
+      {
+        "sev": "warn",
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -10443,8 +10403,8 @@
     "year": 1950,
     "ship_type": "patrol_frigate",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.3,
     "raw_json_valid": false,
     "raw_text_len": 919,
     "raw_fields_present": [],
@@ -10514,7 +10474,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -10524,13 +10484,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.85"
+        "code": "speed_role_band",
+        "msg": "speed 20.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 20.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -10549,8 +10509,8 @@
     "year": 1944,
     "ship_type": "gunboat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.2,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 764,
     "raw_fields_present": [],
@@ -10656,8 +10616,8 @@
     "year": 1885,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.3,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 818,
     "raw_fields_present": [],
@@ -10758,8 +10718,8 @@
     "year": 1940,
     "ship_type": "sloop",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.5,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 927,
     "raw_fields_present": [],
@@ -10829,7 +10789,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -10839,13 +10799,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.96"
+        "code": "speed_role_band",
+        "msg": "speed 17.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 17.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -10865,7 +10825,7 @@
     "ship_type": "destroyer",
     "hull_kind": "destroyer",
     "gen_returncode": 0,
-    "gen_elapsed_s": 0.3,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 1102,
     "raw_fields_present": [],
@@ -11168,8 +11128,8 @@
     "year": 1888,
     "ship_type": "protected_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 3.9,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 820,
     "raw_fields_present": [],
@@ -11270,8 +11230,8 @@
     "year": 1942,
     "ship_type": "light_cruiser",
     "hull_kind": "cruiser",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 899,
     "raw_fields_present": [],
@@ -11372,8 +11332,8 @@
     "year": 1939,
     "ship_type": "coastal_defense_ship",
     "hull_kind": "coastal_battleship",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.4,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 866,
     "raw_fields_present": [],
@@ -11473,8 +11433,8 @@
     "year": 1950,
     "ship_type": "destroyer_escort",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.6,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": true,
     "raw_text_len": 920,
     "raw_fields_present": [],
@@ -11544,7 +11504,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 92.0,
+    "plausibility_score": 94.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -11554,8 +11514,8 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.65"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -11580,8 +11540,8 @@
     "year": 1931,
     "ship_type": "patrol_boat",
     "hull_kind": "other",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.1,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 921,
     "raw_fields_present": [],
@@ -11651,8 +11611,8 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 82.0,
-    "plausibility_verdict": "review",
+    "plausibility_score": 90.0,
+    "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
         "sev": "warn",
@@ -11661,18 +11621,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.66"
-      },
-      {
-        "sev": "warn",
-        "code": "main_caliber_range",
-        "msg": "main caliber 76"
-      },
-      {
-        "sev": "warn",
         "code": "main_caliber_displacement_band",
         "msg": "main-caliber per thousand tons 123 mm/kt outside normal band 8-90 mm/kt"
+      },
+      {
+        "sev": "warn",
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
@@ -11697,8 +11652,8 @@
     "year": 1950,
     "ship_type": "patrol_frigate",
     "hull_kind": "destroyer",
-    "gen_returncode": 0,
-    "gen_elapsed_s": 4.8,
+    "gen_returncode": 1,
+    "gen_elapsed_s": 0.2,
     "raw_json_valid": false,
     "raw_text_len": 906,
     "raw_fields_present": [],
@@ -11768,7 +11723,7 @@
       }
     ],
     "schema_errors": [],
-    "plausibility_score": 88.0,
+    "plausibility_score": 90.0,
     "plausibility_verdict": "accepted",
     "plausibility_findings": [
       {
@@ -11778,13 +11733,13 @@
       },
       {
         "sev": "warn",
-        "code": "displacement_area_ratio",
-        "msg": "W/(L*B) 1.85"
+        "code": "speed_role_band",
+        "msg": "speed 20.9 kn outside normal band 22-42 kn"
       },
       {
         "sev": "warn",
-        "code": "speed_role_band",
-        "msg": "speed 20.9 kn outside normal band 22-42 kn"
+        "code": "stale_validation_issues",
+        "msg": "stored validation_issues differ from current rule evaluation"
       }
     ],
     "era_checks": [
