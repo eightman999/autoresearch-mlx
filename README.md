@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # autoresearch-mlx
 
 Apple Silicon (MLX) port of [Karpathy's autoresearch](https://github.com/karpathy/autoresearch).
@@ -98,3 +100,7 @@ decides, and writes samples to `rigor_ledger.jsonl`.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
